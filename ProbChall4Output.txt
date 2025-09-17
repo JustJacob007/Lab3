@@ -1,0 +1,15 @@
+Enter the score for exam 1: 90
+Enter the score for exam 2: 95
+Enter the score for exam 3: 86
+With an avg score of 90.3
+Your grade is: A
+Enter the score for exam 1: 89
+Enter the score for exam 2: 70
+Enter the score for exam 3: 80
+With an avg score of 79.7
+Your grade is: C
+Enter the score for exam 1: 76
+Enter the score for exam 2: 50
+Enter the score for exam 3: 52
+With an avg score of 59.3
+Your grade is: F
